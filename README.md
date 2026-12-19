@@ -13,11 +13,11 @@ Berapa hektare lahan yang dibuka untuk food estate di AOI Merauke antara Septemb
 | Berkas | Keterangan |
 |---|---|
 | `deteksi_pembukaan_lahan_merauke.ipynb` | Notebook utama, tahap 1–7 dari data mentah sampai angka akhir |
+| `model_random_forest_merauke.ipynb` | Model ML tambahan (Random Forest) pembanding Otsu tahap 4; dijalankan setelah notebook utama karena membaca berkas di `processed/` |
 | `aoi.geojson` | Batas AOI (WGS84), ±20,1 × 20,1 km |
 
 ## Data
 Citra tidak disimpan di repo karena ukurannya besar. Unduh dari folder Drive berikut:
-
 **Tautan data:** https://drive.google.com/drive/folders/1yM-iPBz2bygeXjm6sq-D_BkE_levHWFZ?usp=sharing
 
 | | Scene 2023 | Scene 2026 |
@@ -34,7 +34,7 @@ Citra tidak disimpan di repo karena ukurannya besar. Unduh dari folder Drive ber
 
 ## Cara menjalankan
 1. Simpan kedua berkas `.tif` di Google Drive, misalnya pada folder `MyDrive/PCD Tubes Kelompok 5/Citra/`.
-2. Buka notebook di Google Colab (tombol *Open in Colab* di bagian atas notebook).
+2. Buka notebook di Google Colab (File → Upload notebook, atau buka dari Drive).
 3. Jalankan semua sel (*Runtime → Run all*) dan izinkan akses Drive. Notebook mencari berkas `.tif` secara otomatis; jika tidak ditemukan, berkas bisa diunggah manual.
 4. Hasil antara dan akhir (citra prapemrosesan, mask, peta label, tabel fitur, kode rantai, titik kebenaran dasar, peta hasil) tersimpan di subfolder `processed/`.
 
@@ -50,6 +50,7 @@ Dijalankan di Google Colab (Python 3).
 | scikit-image | 0.25.2 |
 | scipy | 1.16.3 |
 | matplotlib | 3.10.0 |
+| scikit-learn | 1.6.1 |
 
 ## Benih acak
 - `np.random.default_rng(42)`: sampling terstratifikasi 160 titik kebenaran dasar (tahap 7)
@@ -62,3 +63,5 @@ Dijalankan di Google Colab (Python 3).
 
 ## Atribusi
 Contains modified Copernicus Sentinel data 2023, 2026.
+
+| `model_random_forest_merauke.ipynb` | Model ML tambahan (Random Forest) pembanding Otsu tahap 4; dijalankan setelah notebook utama karena membaca berkas di `processed/` |
