@@ -1,0 +1,23 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "nama": "AOI pembukaan lahan food estate Merauke",
+        "crs_analisis": "EPSG:32754",
+        "ukuran": "2009 x 2009 piksel (10 m), ±20,1 x 20,1 km"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [139.215631, -7.553355],
+          [139.396819, -7.553355],
+          [139.396819, -7.372511],
+          [139.215631, -7.372511],
+          [139.215631, -7.553355]
+        ]]
+      }
+    }
+  ]
+}
